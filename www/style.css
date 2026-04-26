@@ -1,0 +1,33 @@
+/* Custom overrides on top of the bslib "flatly" theme. */
+
+.navbar-brand {
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+.card-header {
+  font-weight: 600;
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #e7e9ec;
+}
+
+/* DT tables: tighter rows, navy headers */
+table.dataTable thead th {
+  background-color: #1F4E79;
+  color: #fff;
+  font-weight: 500;
+}
+
+table.dataTable tbody tr:hover {
+  background-color: #f0f6fc !important;
+}
+
+/* Spinner colour */
+.shiny-spinner-output-container .load-container {
+  color: #1F4E79;
+}
+
+/* Sidebar tweaks */
+.bslib-sidebar-layout > .sidebar {
+  background-color: #fafbfc;
+}

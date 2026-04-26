@@ -1,0 +1,15 @@
+# =============================================================
+# .Renviron.example  ->  copy to .Renviron and fill in your creds
+#
+# .Renviron is gitignored. NEVER commit a real one.
+# After editing .Renviron, restart your R session for it to take
+# effect (Session -> Restart R in RStudio).
+# =============================================================
+
+SF_SERVER=xy12345.us-east-1.aws.snowflakecomputing.com
+SF_USER=YOUR_SNOWFLAKE_USER
+SF_PWD=YourStrongPassword
+SF_DATABASE=MOVIELENS_DB
+SF_SCHEMA=RAW
+SF_WAREHOUSE=COMPUTE_WH
+SF_ROLE=ACCOUNTADMIN

@@ -1,0 +1,30 @@
+# Secrets
+.Renviron
+.snowflake/
+
+# Raw data (re-downloadable, large)
+data/*
+!data/.gitkeep
+
+# Cached models (re-buildable from Snowflake)
+cache/*
+!cache/.gitkeep
+
+# RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+# (movie-rec-explorer.Rproj IS committed so collaborators can open the project)
+
+# OS
+.DS_Store
+Thumbs.db
+
+# rsconnect deploy artifacts
+rsconnect/
+
+# renv
+renv/library/
+renv/local/
+renv/staging/
